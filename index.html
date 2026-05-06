@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HalalAndHaram - Halal Product Certification & Checker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="topbar">
+        <div class="topbar-inner">
+          <span>Call: 0333 344 7886</span>
+          <span>Email: info@halalandharam.example</span>
+          <span>Serving halal-conscious shoppers worldwide</span>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="logo" href="#top" aria-label="HalalAndHaram home">
+          <span class="logo-mark">HH</span>
+          <span>
+            HalalAndHaram
+            <small>Product Guidance</small>
+          </span>
+        </a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#checker">Product Checker</a>
+          <a href="#certified">Certified Directory</a>
+          <a href="#resources">Resources</a>
+          <a href="#news">News</a>
+        </div>
+        <a class="button nav-button" href="#checker">Check Product</a>
+      </nav>
+
+      <section id="top" class="hero hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Confidence, assurance, and clarity</p>
+          <h1>Know whether the products you use are genuinely halal.</h1>
+          <p class="hero-text">
+            HalalAndHaram helps Muslims check products, understand ingredients,
+            and find halal-friendly suppliers. Search by product name, barcode,
+            country, or ingredient list to get a clear halal, haram, or doubtful
+            result.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#checker">Check a product</a>
+            <a class="button secondary" href="#certified">Find certified members</a>
+          </div>
+        </div>
+
+        <aside class="finder-card" aria-label="Find halal products">
+          <h2>Find halal products near you</h2>
+          <p>Search our sample directory by location, product, or supplier type.</p>
+          <form class="finder-form">
+            <label for="directorySearch">Address, city, product, or region</label>
+            <input id="directorySearch" type="text" placeholder="e.g. London, Malaysia, snacks" />
+            <div class="finder-row">
+              <select aria-label="Supplier type">
+                <option>All categories</option>
+                <option>Products</option>
+                <option>Restaurants</option>
+                <option>Butchers</option>
+                <option>Suppliers</option>
+              </select>
+              <select aria-label="Distance">
+                <option>5 miles</option>
+                <option>10 miles</option>
+                <option>25 miles</option>
+                <option>Global</option>
+              </select>
+            </div>
+            <a class="button primary" href="#checker">Search products</a>
+          </form>
+        </aside>
+      </section>
+    </header>
+
+    <main>
+      <section class="stats-band" aria-label="HalalAndHaram directory stats">
+        <article><strong>26</strong><span>Global sample products</span></article>
+        <article><strong>18</strong><span>Countries and regions</span></article>
+        <article><strong>3</strong><span>Clear result types</span></article>
+        <article><strong>100%</strong><span>Ingredient explanations</span></article>
+      </section>
+
+      <section id="about" class="section mission-section">
+        <div class="mission-copy">
+          <p class="eyebrow">Our main goal</p>
+          <h2>Helping Muslims feel confident about what they consume.</h2>
+          <p>
+            Inspired by halal certification directories like HMC, this prototype
+            explains why a product may be halal, haram, or doubtful. It focuses
+            on transparency, ingredient awareness, and certification reminders.
+          </p>
+        </div>
+        <div class="mission-cards">
+          <article>
+            <h3>Vision</h3>
+            <p>Make halal product guidance easy to understand anywhere in the world.</p>
+          </article>
+          <article>
+            <h3>Mission</h3>
+            <p>Combine product lookup, ingredient scanning, and clear education.</p>
+          </article>
+          <article>
+            <h3>Ethos</h3>
+            <p>When a product is doubtful, encourage verification with trusted scholars or certifiers.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="checker" class="section checker-section">
+        <div class="section-heading">
+          <p class="eyebrow">Product detector</p>
+          <h2>Check before you buy</h2>
+          <p>
+            Enter what you see on the package. The checker scans global sample
+            products and ingredient rules for gelatin, pork, alcohol, enzymes,
+            flavorings, and other doubtful terms.
+          </p>
+        </div>
+
+        <div class="checker-layout">
+          <form class="checker-card" id="checkerForm">
+            <label for="productName">Product name or barcode</label>
+            <input
+              id="productName"
+              name="productName"
+              type="text"
+              placeholder="e.g. Indonesia, Oreo, 089686170013, ramen"
+              autocomplete="off"
+            />
+
+            <label for="ingredients">Ingredients</label>
+            <textarea
+              id="ingredients"
+              name="ingredients"
+              rows="6"
+              placeholder="Paste ingredients here, e.g. sugar, milk, gelatin, natural flavors..."
+            ></textarea>
+
+            <div class="form-actions">
+              <button class="button primary" type="submit">Detect status</button>
+              <button class="button ghost" id="clearButton" type="button">Clear</button>
+            </div>
+          </form>
+
+          <article class="result-card" id="resultCard" aria-live="polite">
+            <div class="empty-state">
+              <span class="empty-icon">?</span>
+              <h3>No product checked yet</h3>
+              <p>Type a name, barcode, or ingredients to see a halal status.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="certified" class="section directory-section">
+        <div class="section-heading">
+          <p class="eyebrow">Certified directory</p>
+          <h2>Latest members and suppliers</h2>
+          <p>
+            A sample directory section like a halal certification website would
+            use. These are placeholder entries for the prototype.
+          </p>
+        </div>
+        <div class="directory-grid">
+          <article><span>Supplier</span><h3>Madina Halal Grocery</h3><p>Leicester, United Kingdom</p></article>
+          <article><span>Restaurant</span><h3>Green Crescent Kitchen</h3><p>Toronto, Canada</p></article>
+          <article><span>Butcher</span><h3>Amanah Meat Market</h3><p>Chicago, United States</p></article>
+          <article><span>Non-meat supplier</span><h3>Pure Ingredients Co.</h3><p>Kuala Lumpur, Malaysia</p></article>
+          <article><span>Dessert shop</span><h3>Sweet Sunnah Desserts</h3><p>Dubai, UAE</p></article>
+          <article><span>School supplier</span><h3>Noor Lunch Services</h3><p>Birmingham, United Kingdom</p></article>
+        </div>
+      </section>
+
+      <section id="examples" class="section examples-section">
+        <div class="section-heading">
+          <p class="eyebrow">Try a sample</p>
+          <h2>Global product examples</h2>
+          <p>
+            Browse sample products from North America, Europe, Asia, Australia,
+            the Middle East, Africa, and Latin America.
+          </p>
+        </div>
+        <div class="sample-grid" id="sampleGrid"></div>
+      </section>
+
+      <section id="resources" class="section info-grid">
+        <article>
+          <span class="step-number">01</span>
+          <h3>Learning resources</h3>
+          <p>
+            Learn about common haram ingredients, doubtful additives, and what
+            makes food genuinely halal.
+          </p>
+        </article>
+        <article>
+          <span class="step-number">02</span>
+          <h3>Certification guide</h3>
+          <p>
+            Understand why meat, gelatin, enzymes, and flavorings often require
+            verified halal certification.
+          </p>
+        </article>
+        <article>
+          <span class="step-number">03</span>
+          <h3>Product reports</h3>
+          <p>
+            Every checker result includes reasons, confidence, and practical
+            next steps for doubtful products.
+          </p>
+        </article>
+      </section>
+
+      <section id="news" class="section news-section">
+        <div class="section-heading">
+          <p class="eyebrow">The latest</p>
+          <h2>HalalAndHaram updates</h2>
+        </div>
+        <div class="news-grid">
+          <article>
+            <time>May 2026</time>
+            <h3>Global product database expanded</h3>
+            <p>Added sample products from Asia, Europe, Africa, the Middle East, and the Americas.</p>
+          </article>
+          <article>
+            <time>May 2026</time>
+            <h3>Doubtful ingredient scanner launched</h3>
+            <p>The checker now flags gelatin, rennet, enzymes, collagen, flavorings, and alcohol terms.</p>
+          </article>
+          <article>
+            <time>May 2026</time>
+            <h3>Certification-style directory added</h3>
+            <p>New homepage sections highlight suppliers, resources, and halal education.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        HalalAndHaram is an educational prototype. Always verify doubtful products
+        with a trusted halal certification authority.
+      </p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

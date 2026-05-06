@@ -1,0 +1,9 @@
+{
+  "name": "halal-and-haram-checker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A lightweight halal and haram product detection website prototype.",
+  "scripts": {
+    "start": "python3 -m http.server 5173"
+  }
+}
